@@ -1,0 +1,8 @@
+{
+  "libpath": "",
+  "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+  "output": {
+    "type": "grpc",
+    "endpoint": "127.0.0.1:50051"
+  }
+}

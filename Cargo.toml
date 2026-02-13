@@ -1,0 +1,15 @@
+[package]
+name = "state-diff-plugin"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+agave-geyser-plugin-interface = "=3.0.14"
+serde = "1.0.228"
+serde_json = "1.0.149"
+solana-sdk = "3.0.0"
+bs58 = "0.5.1"
+thiserror = "2.0.18"
